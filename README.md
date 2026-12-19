@@ -86,7 +86,7 @@ adb shell pm enable com.google.android.tvlauncher
 
 ### Requirements
 
-- Android 8.0+ (`minSdk 26`, `targetSdk 35`)
+- Android 5.0 Lollipop+ (`minSdk 21`, `targetSdk 35`)
 - ABI-independent bytecode (works on 32-bit `armeabi-v7a` and 64-bit `arm64-v8a` TV boxes)
 
 ---
@@ -171,7 +171,7 @@ adb shell pm enable com.google.android.tvlauncher
 
 ### Yêu cầu hệ thống
 
-- Android 8.0 trở lên (`minSdk 26`, `targetSdk 35`)
+- Android 5.0 Lollipop trở lên (`minSdk 21`, `targetSdk 35`)
 - Tương thích cả TV Box 32-bit (`armeabi-v7a`) lẫn 64-bit (`arm64-v8a`)
 
 ---

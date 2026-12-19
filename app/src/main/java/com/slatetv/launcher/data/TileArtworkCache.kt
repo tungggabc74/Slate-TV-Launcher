@@ -9,6 +9,7 @@ import android.graphics.Canvas
 import android.graphics.Color
 import android.graphics.drawable.BitmapDrawable
 import android.graphics.drawable.Drawable
+import android.os.Build
 import android.os.Handler
 import android.os.Looper
 import android.util.LruCache
@@ -206,7 +207,8 @@ class TileArtworkCache(context: Context) {
     }
 
     private fun isHardwareBitmap(bitmap: Bitmap): Boolean {
-        return bitmap.config == Bitmap.Config.HARDWARE
+        return Build.VERSION.SDK_INT >= Build.VERSION_CODES.O &&
+            bitmap.config == Bitmap.Config.HARDWARE
     }
 
     private fun extractSoftBackdropColor(bitmap: Bitmap): Int {
