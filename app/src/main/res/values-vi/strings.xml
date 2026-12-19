@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Slate TV</string>
+
+    <!-- Header & Home -->
+    <string name="action_launcher_settings">Tùy chỉnh</string>
+    <string name="empty_apps">Không tìm thấy ứng dụng</string>
+    <string name="hint_long_press">Giữ OK để sắp xếp</string>
+    <string name="hint_layout_locked">Đã khóa bố cục</string>
+
+    <!-- Main Customize Drawer -->
+    <string name="settings_title">Tùy chỉnh</string>
+    <string name="settings_subtitle">Giao diện lưới nhẹ Slate TV</string>
+    <string name="setting_manage_dock">Quản lý thanh chính</string>
+    <string name="setting_manage_dock_value">%1$d/%2$d đã ghim</string>
+    <string name="setting_lock_layout">Khóa bố cục</string>
+    <string name="setting_appearance">Giao diện</string>
+    <string name="setting_clock_calendar">Đồng hồ &amp; Lịch</string>
+    <string name="setting_grid_columns">Số ứng dụng mỗi hàng</string>
+    <string name="setting_grid_columns_value">%1$d cột</string>
+    <string name="setting_app_labels">Tên ứng dụng</string>
+    <string name="setting_sideloaded">Ứng dụng cài ngoài</string>
+    <string name="setting_language">Ngôn ngữ</string>
+    <string name="setting_hidden_apps">Ứng dụng đã ẩn</string>
+    <string name="setting_hidden_apps_value">%1$d ứng dụng</string>
+    <string name="setting_system_settings">Cài đặt hệ thống (Android)</string>
+    <string name="memory_summary">Bộ nhớ trống: %1$d MB / %2$d MB</string>
+
+    <!-- Second-level Selection Subtitles & Common States -->
+    <string name="subpanel_back_hint">Bấm Quay lại (Back) để trở về</string>
+    <string name="state_locked">Đang khóa</string>
+    <string name="state_unlocked">Đang mở</string>
+    <string name="state_always">Luôn hiện</string>
+    <string name="state_on_focus">Khi chọn</string>
+    <string name="state_visible">Đang hiện</string>
+    <string name="state_tv_only">Chỉ TV</string>
+    <string name="state_on">Bật</string>
+    <string name="state_off">Tắt</string>
+    <string name="state_show">Hiện</string>
+    <string name="state_hide">Ẩn</string>
+
+    <!-- Themes -->
+    <string name="theme_midnight">Tối (tvOS)</string>
+    <string name="theme_slate">Xám đậm</string>
+    <string name="theme_aurora">Xanh đêm</string>
+    <string name="theme_light">Sáng (tvOS)</string>
+
+    <!-- Clock & Calendar Sub-panel -->
+    <string name="clock_format">Định dạng giờ</string>
+    <string name="clock_format_24h">24 giờ</string>
+    <string name="clock_format_12h">12 giờ</string>
+    <string name="clock_size">Cỡ chữ đồng hồ</string>
+    <string name="clock_size_compact">Nhỏ</string>
+    <string name="clock_size_standard">Vừa</string>
+    <string name="clock_size_large">Lớn</string>
+    <string name="clock_show_seconds">Hiển thị giây</string>
+    <string name="calendar_show_lunar">Lịch Âm Việt Nam</string>
+    <string name="calendar_show_events">Ngày lễ &amp; sự kiện</string>
+    <string name="clock_summary_24h">24h • %1$s</string>
+    <string name="clock_summary_12h">12h • %1$s</string>
+
+    <!-- Dock & Hidden Managers -->
+    <string name="manage_dock_subtitle">Chọn ứng dụng để ghim (%1$d/%2$d vị trí)</string>
+    <string name="badge_pinned_slot">Ghim #%1$d</string>
+    <string name="badge_pin">Ghim</string>
+    <string name="hidden_apps_subtitle">Chọn ứng dụng để hiện lại trên màn hình</string>
+    <string name="action_unhide">Hiện lại</string>
+
+    <!-- App Quick Actions -->
+    <string name="action_unpin_dock">Bỏ khỏi thanh chính</string>
+    <string name="action_pin_dock">Ghim lên thanh chính</string>
+    <string name="action_move_left">Di chuyển sang trái</string>
+    <string name="action_move_right">Di chuyển sang phải</string>
+    <string name="action_hide_app">Ẩn ứng dụng</string>
+    <string name="action_app_info">Thông tin ứng dụng</string>
+    <string name="action_uninstall">Gỡ cài đặt</string>
+
+    <!-- Toasts -->
+    <string name="toast_dock_full">Thanh chính đã đầy (%1$d/%2$d) — hãy bỏ ghim bớt 1 ứng dụng</string>
+    <string name="toast_unable_open_app">Không thể mở %1$s</string>
+    <string name="toast_unable_open_settings">Không thể mở Cài đặt hệ thống</string>
+    <string name="toast_unable_open_app_info">Không thể mở Thông tin ứng dụng</string>
+    <string name="toast_unable_uninstall">Không thể gỡ cài đặt ứng dụng</string>
+</resources>

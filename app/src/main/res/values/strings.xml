@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">Slate TV</string>
+
+    <!-- Header & Home -->
+    <string name="action_launcher_settings">Customize</string>
+    <string name="empty_apps">No apps found</string>
+    <string name="hint_long_press">Hold OK to arrange</string>
+    <string name="hint_layout_locked">Layout locked</string>
+
+    <!-- Main Customize Drawer -->
+    <string name="settings_title">Customize</string>
+    <string name="settings_subtitle">Lightweight Slate TV Grid</string>
+    <string name="setting_manage_dock">Manage Top Dock</string>
+    <string name="setting_manage_dock_value" tools:ignore="PluralsCandidate">%1$d/%2$d pinned</string>
+    <string name="setting_lock_layout">Lock Layout</string>
+    <string name="setting_appearance">Appearance</string>
+    <string name="setting_clock_calendar">Clock &amp; Calendar</string>
+    <string name="setting_grid_columns">Apps per Row</string>
+    <string name="setting_grid_columns_value" tools:ignore="PluralsCandidate">%1$d columns</string>
+    <string name="setting_app_labels">App Labels</string>
+    <string name="setting_sideloaded">Sideloaded Apps</string>
+    <string name="setting_language">Language</string>
+    <string name="setting_hidden_apps">Hidden Apps</string>
+    <string name="setting_hidden_apps_value" tools:ignore="PluralsCandidate">%1$d hidden</string>
+    <string name="setting_system_settings">Android System Settings</string>
+    <string name="memory_summary">Free memory: %1$d MB / %2$d MB</string>
+
+    <!-- Second-level Selection Subtitles & Common States -->
+    <string name="subpanel_back_hint">Press Back to return</string>
+    <string name="state_locked">Locked</string>
+    <string name="state_unlocked">Unlocked</string>
+    <string name="state_always">Always</string>
+    <string name="state_on_focus">On Focus</string>
+    <string name="state_visible">Visible</string>
+    <string name="state_tv_only">TV Only</string>
+    <string name="state_on">On</string>
+    <string name="state_off">Off</string>
+    <string name="state_show">Show</string>
+    <string name="state_hide">Hide</string>
+
+    <!-- Themes -->
+    <string name="theme_midnight">tvOS Dark</string>
+    <string name="theme_slate">Deep Slate</string>
+    <string name="theme_aurora">Midnight Indigo</string>
+    <string name="theme_light">tvOS Light</string>
+
+    <!-- Clock & Calendar Sub-panel -->
+    <string name="clock_format">Clock Format</string>
+    <string name="clock_format_24h">24-hour</string>
+    <string name="clock_format_12h">12-hour</string>
+    <string name="clock_size">Clock Size</string>
+    <string name="clock_size_compact">Compact</string>
+    <string name="clock_size_standard">Standard</string>
+    <string name="clock_size_large">Large</string>
+    <string name="clock_show_seconds">Show Seconds</string>
+    <string name="calendar_show_lunar">Vietnamese Lunar Date</string>
+    <string name="calendar_show_events">Holidays &amp; Events</string>
+    <string name="clock_summary_24h">24h • %1$s</string>
+    <string name="clock_summary_12h">12h • %1$s</string>
+
+    <!-- Dock & Hidden Managers -->
+    <string name="manage_dock_subtitle" tools:ignore="PluralsCandidate">Select apps to pin (%1$d/%2$d slots)</string>
+    <string name="badge_pinned_slot">Pinned #%1$d</string>
+    <string name="badge_pin">Pin</string>
+    <string name="hidden_apps_subtitle">Select an app to restore to the grid</string>
+    <string name="action_unhide">Restore</string>
+
+    <!-- App Quick Actions -->
+    <string name="action_unpin_dock">Remove from Top Dock</string>
+    <string name="action_pin_dock">Pin to Top Dock</string>
+    <string name="action_move_left">Move Left</string>
+    <string name="action_move_right">Move Right</string>
+    <string name="action_hide_app">Hide App</string>
+    <string name="action_app_info">App Info</string>
+    <string name="action_uninstall">Uninstall</string>
+
+    <!-- Toasts -->
+    <string name="toast_dock_full">Top Dock is full (%1$d/%2$d) — unpin an app first</string>
+    <string name="toast_unable_open_app">Unable to open %1$s</string>
+    <string name="toast_unable_open_settings">Unable to open System Settings</string>
+    <string name="toast_unable_open_app_info">Unable to open App Info</string>
+    <string name="toast_unable_uninstall">Unable to uninstall app</string>
+</resources>
